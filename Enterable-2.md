@@ -15,7 +15,7 @@ Diagrama de clases
  
 Diagrama de arquitectura 
 
-https://github.com/dpelaezv2/RentAGame/blob/main/RentAGamePage/public/img/DiagramaArquitectura.jpg
+![](https://github.com/dpelaezv2/RentAGame/blob/main/RentAGamePage/public/img/DiagramaArquitectura.jpg)
  
  
  
