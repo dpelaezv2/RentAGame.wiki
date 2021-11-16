@@ -2,7 +2,7 @@ Entregable # 1 – Arquitectura MVC
  
 Logo equipo 
 
-
+![](https://github.com/dpelaezv2/RentAGame/blob/main/RentAGamePage/public/img/logo.jpg)
  
  
 Modelo verbal definitivo 
